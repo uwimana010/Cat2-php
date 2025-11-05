@@ -1,0 +1,16 @@
+body { background-color: #f9fafb; }
+.navbar-brand { font-weight: 700; }
+.card-hover:hover { transform: translateY(-2px); box-shadow: 0 8px 24px rgba(0,0,0,0.08); }
+.table thead th { background:#f1f3f5; }
+.btn-primary { background:#0d6efd; border-color:#0d6efd; }
+.badge { font-weight: 500; }
+
+/* Admin dashboard layout: ensure footer stays at the bottom */
+.admin-dashboard-container { min-height: calc(100vh - 140px); }
+/* Near-black footer only on admin dashboard page */
+.admin-dashboard-container + footer { 
+  background: #111827 !important; /* very dark slate, not pure black */
+  color: #e5e7eb !important;
+}
+.admin-dashboard-container + footer a { color: #cbd5e1; }
+.admin-dashboard-container + footer .text-muted { color: #cbd5e1 !important; }
